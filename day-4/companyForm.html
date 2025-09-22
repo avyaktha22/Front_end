@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Form</title>
+</head>
+<body>
+  <h1>Job Application Form</h1>
+  <form action="" method="post">
+    
+    <!-- Personal Info -->
+    <label for="fullname">Full Name:</label><br>
+    <input type="text" id="fullname" name="fullname" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone" required><br><br>
+
+    <label for="address">Address:</label><br>
+    <textarea id="address" name="address" rows="3"></textarea><br><br>
+
+    <!-- Job Details -->
+    <label for="position">Position Applied For:</label><br>
+    <input type="text" id="position" name="position" required><br><br>
+
+    <label for="experience">Years of Experience:</label><br>
+    <input type="number" id="experience" name="experience" min="0"><br><br>
+
+    <label for="department">Preferred Department:</label><br>
+    <select id="department" name="department">
+      <option value="IT">IT</option>
+      <option value="HR">HR</option>
+      <option value="Finance">Finance</option>
+      <option value="Marketing">Marketing</option>
+      <option value="Sales">Sales</option>
+    </select><br><br>
+
+    <!-- Education -->
+    <label for="qualification">Highest Qualification:</label><br>
+    <input type="text" id="qualification" name="qualification"><br><br>
+
+    <label for="university">University/College:</label><br>
+    <input type="text" id="university" name="university"><br><br>
+
+    <!-- Resume -->
+    <label for="resume">Upload Resume:</label><br>
+    <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx"><br><br>
+
+    <!-- Availability -->
+    <label for="startdate">Earliest Start Date:</label><br>
+    <input type="date" id="startdate" name="startdate"><br><br>
+
+    <!-- Gender -->
+    <label>Select Gender:</label><br>
+    <input type="radio" id="male" name="gender" value="Male">                                   
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="Female">
+    <label for="female">Female</label>
+    <input type="radio" id="other" name="gender" value="Other">
+    <label for="other">Other</label><br><br>
+
+    <!-- Terms -->
+    <input type="checkbox" id="agree" name="agree" required>
+    <label for="agree">I confirm that the information provided is accurate.</label><br><br>
+
+    <!-- Submit -->
+    <button type="submit">Submit Application</button>
+  </form>
+</body>
+</html>

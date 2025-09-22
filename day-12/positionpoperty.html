@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positioning Example</title>
+    <style>
+        body{
+            height:200vh;
+        }
+        .relative{
+            border:10px;
+            position: relative;
+            width: 100px;
+            height: 100px;
+            left:20px;
+            top: 30px;
+        }
+        .absolute-conatiner{
+            position: relative;
+            top: 10px;
+            right:10px;
+            background-color: green;
+            padding: 10px;
+        }
+        .absolute-box{
+            position: absolute;
+            width: 300px;
+            height: 200px;
+            background-color: grey;
+        }
+        .fixed{
+            position:fixed;
+            top: 100px;
+        }
+        .sticky{
+            position: sticky;
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="absolute-container">
+        <div class="absolute-box">Absolute Positon</div>
+    </div>
+    <div class="relative">lorem</div>
+    <div class="fixed">Fixed Element</div>
+    <div class="sticky">Sticky element</div>
+</body>
+</html>'
+'

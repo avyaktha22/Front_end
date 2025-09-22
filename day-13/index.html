@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        nav{
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px;
+            position: sticky;
+            height: 70px;
+            top:0;
+            background-color: aquamarine;
+        }
+        .nav-links{
+            display:flex;
+            list-style: none;
+            gap: 20px;
+        }
+        .nav-links a{
+            text-decoration: none;
+        }
+        ul{
+            display: flex;
+        }
+        .user-actions{
+            display: flex;
+            align-items: center;
+        }
+        .user-actions a{
+            color:rgb(36, 34, 34);
+        }
+        hero h1{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <div class="logo">App</div>
+    <ul class="nav-links">
+        <li href="">Home</li>
+        <li href="">About us</li>
+        <li href="">Contact</li>
+        <li href="">Services</li>
+    </ul>
+    <div class="user-actions">
+        <a href=""><i class="fa-regular fa-circle-user"></i></a>
+        <a href="">Login / Signup</a>
+    </div>
+    </nav>
+    <section class="hero">
+    <h1>Online Booking App</h1>
+    <p>Book your tickets, hotels, and services instantly with our easy-to-use platform. 
+       Manage your bookings hassle-free anytime, anywhere.</p>
+    <button class="cd-button">Download</button>
+  </section>
+</html> 
